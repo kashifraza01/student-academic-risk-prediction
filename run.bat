@@ -1,6 +1,7 @@
 @echo off
 title Student Academic Risk Project
-echo Installing packages and starting the app...
-python -m pip install pandas scikit-learn matplotlib streamlit joblib numpy --quiet
+echo Checking and installing required packages...
+python -m pip install -r requirements.txt --quiet
+echo Starting Streamlit app...
 python -m streamlit run app.py
 pause
